@@ -12,7 +12,7 @@
 | qgis | Hub | Maintainer | Link | goals | License | Base | Comments |
 | postgres/postGIS | Hub | Maintainer | Link | goals | License | Base | Comments |
 | geoserver | `winsent/geoserver` | [winsento](https://github.com/winsento)/"ololoteam", independent | https://bitbucket.org/ololoteam/geoserver-docker | unclear - production? | - | | uses Oracle Java |
-| mapserver | Hub | Maintainer | Link | goals | License | Base | Comments |
+| mapserver | `geodata/mapserver` | [GeoData Institute](https://github.com/geo-data), 3rd party  | https://github.com/geo-data/mapserver-docker | mapserver with a "broad range of options enabled including a comprehensive GDAL library" | - | `geodata/gdal:latest` | good instructions |
 | geogig | Hub | Maintainer | Link | goals | License | Base | Comments |
 | tileserver-mapnik | Hub | Maintainer | Link | goals | License | Base | Comments |
 | osm2vectortiles | Hub | Maintainer | Link | goals | License | Base | Comments |
@@ -21,11 +21,11 @@
 | geoblacklight | Hub | Maintainer | Link | goals | License | Base | Comments |
 | orfeo | Hub | Maintainer | Link | goals | License | Base | Comments |
 | imagemagick | Hub | Maintainer | Link | goals | License | Base | Comments |
-| gdal | `geodata/gdal` | [GeoData Institute](https://github.com/geo-data) | https://github.com/geo-data/gdal-docker | build specific versions of gdal from source, see [tags](https://hub.docker.com/r/geodata/gdal/tags/) | - | `ubuntu:trusty` | some forks, e.g. [geometalab](https://hub.docker.com/r/geometalab/gdal-debian/), compare on GitHub before use |
+| gdal | `geodata/gdal` | [GeoData Institute](https://github.com/geo-data), 3rd party | https://github.com/geo-data/gdal-docker | build specific versions of gdal from source, see [tags](https://hub.docker.com/r/geodata/gdal/tags/) | - | `ubuntu:trusty` | some forks, e.g. [geometalab](https://hub.docker.com/r/geometalab/gdal-debian/), compare on GitHub before use |
 | gdal | `spara/gdal_ef` | independent | https://github.com/spara/gdal-docker | demo FOSS4G-NA 2016 | - | `ubuntu:trusty` | - |
 | pdal | Hub | Maintainer | Link | goals | License | Base | Comments |
 | saga | Hub | Maintainer | Link | goals | License | Base | Comments |
-| grass | docker pull geodata/grass | Maintainer | Link | goals | License | Base | Comments |
+| grass | `geodata/grass` | [GeoData Institute](https://github.com/geo-data), 3rd party | https://github.com/geo-data/grass-docker | specific subservsion version of grass compiled against specific gdal version | - | `ubuntu:trusty` | good instructions for usage and build, GRASS is build outside of container, see Makefile in repo |
 | opticks | Hub | Maintainer | Link | goals | License | Base | Comments |
 | cartodb | Hub | Maintainer | Link | goals | License | Base | Comments |
 | nominatim | `helvalius/nominatim-docker-development` | helvalius, 3rd party | https://github.com/helvalius/nominatim-docker | builds current master > development | - | `ubuntu:14.04` | includes PG database and apache2 |
@@ -46,7 +46,7 @@
 | geonode | Hub | Maintainer | Link | goals | License | Base | Comments |
 | geosuite | Hub | Maintainer | Link | goals | License | Base | Comments |
 | landsat-base | Hub | Maintainer | Link | goals | License | Base | Comments |
-| cesium terrain server | Hub | Maintainer | Link | goals | License | Base | Comments |
+| cesium terrain server and cesium.js | `geodata/cesium-terrain-server` | [GeoData Institute](https://github.com/geo-data), 3rd party  | https://github.com/geo-data/cesium-terrain-server | goals | - | Base | good documentation, untested because tiles must be created first |
 | geonetwork | Hub | Maintainer | Link | goals | License | Base | Comments |
 | shapely | Hub | Maintainer | Link | goals | License | Base | Comments |
 | fiona | Hub | Maintainer | Link | goals | License | Base | Comments |
@@ -68,6 +68,11 @@
 - https://hub.docker.com/r/tdgp/gdal/ (no Dockerfile)
 - https://hub.docker.com/r/ordnancesurvey/nominatim-runner/ (no instructions, GitHub repo is gone)
 - https://github.com/geo-data/openstreetmap-website-docker (old!)
+- https://hub.docker.com/r/radiantbluetechnologies/rialto-cesium/ (could be interesting fork, but no usage instructions)
+
+## TODO (help welcome!)
+
+- https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=python+geo&starCount=0
 
 ## High level projects with some geo/GIS relation
 
