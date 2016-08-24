@@ -1,62 +1,76 @@
-Process:
+**Process:**
 
 - search (Google, Docker Hub, GitHub) for "geo" or "gis" of "foss4g" and "Docker"
-- check documentation - if it exists (e.g. non-empty description on Hub, link to GitHub with README, ...)
-- test image
+- Is Dockerfile available? if yes, then ...
+- check documentation - if it exists (e.g. non-empty description on Hub, link to GitHub with README, ...) and suffices to execute and check the image, then ...
+- test image, if it runs and test in docs work, add it
 
 | Project | Image on Hub | Maintainer | Link | Specific goals / target users? | License | Base image | Comments |
 | --- | --- | --- | --- | --- | --- |
 | degree | `...` | Degree TMC | https://github.com/tfr42/deegree-docker | - | NA | `tomcat:8-jre7` and `java:8` (which is `debian:jessie`) | aslo docker-compose with PostGIS, [extensive docs from FOSS4G '16](https://docs.google.com/document/d/1DEcTxNKMtJD3LjONKz4O9umowTh3KnMfDB4cuDYBGfI/edit#heading=h.c7bibbfs1pv) |
-| PostGIS |  
-| qgis
-| postgres/postGIS
-| geoserver
-| mapserver
-| geogig
-| tileserver-mapnik
-| osm2vectortiles
-| mapsherpa
-| mapcache
-| geoblacklight
-<!--| Project | Image on Hub | Maintainer | Link | Specific goals / target users? | License | Base image | Comments |-->
-| orfeo
-| imagemagick
+| PostGIS | Hub | Maintainer | Link | goals | License | Base | Comments |
+| qgis | Hub | Maintainer | Link | goals | License | Base | Comments |
+| postgres/postGIS | Hub | Maintainer | Link | goals | License | Base | Comments |
+| geoserver | `winsent/geoserver` | [winsento](https://github.com/winsento)/"ololoteam", independent | https://bitbucket.org/ololoteam/geoserver-docker | unclear - production? | - | | uses Oracle Java |
+| mapserver | Hub | Maintainer | Link | goals | License | Base | Comments |
+| geogig | Hub | Maintainer | Link | goals | License | Base | Comments |
+| tileserver-mapnik | Hub | Maintainer | Link | goals | License | Base | Comments |
+| osm2vectortiles | Hub | Maintainer | Link | goals | License | Base | Comments |
+| mapsherpa | Hub | Maintainer | Link | goals | License | Base | Comments |
+| mapcache | Hub | Maintainer | Link | goals | License | Base | Comments |
+| geoblacklight | Hub | Maintainer | Link | goals | License | Base | Comments |
+| orfeo | Hub | Maintainer | Link | goals | License | Base | Comments |
+| imagemagick | Hub | Maintainer | Link | goals | License | Base | Comments |
 | gdal | `geodata/gdal` | [GeoData Institute](https://github.com/geo-data) | https://github.com/geo-data/gdal-docker | build specific versions of gdal from source, see [tags](https://hub.docker.com/r/geodata/gdal/tags/) | - | `ubuntu:trusty` | some forks, e.g. [geometalab](https://hub.docker.com/r/geometalab/gdal-debian/), compare on GitHub before use |
 | gdal | `spara/gdal_ef` | independent | https://github.com/spara/gdal-docker | demo FOSS4G-NA 2016 | - | `ubuntu:trusty` | - |
-| pdal
-| saga
-| grass
-| opticks
-| cartodb
-| nominatim
-| osmtools
-<!--| Project | Image on Hub | Maintainer | Link | Specific goals / target users? | License | Base image | Comments |-->
-| orsm
-| osmosis
-| osm2pgsql
-| r-spatial
-| neo4j-spatial
-| ckan-spatial
-| ubuntugis-docker
-| elasticsearch
-| mongodb
-| mapnik
-| sahana
-| geonode
-| geosuite
-| landsat-base
-| cesium terrain server
-| geonetwork
-| shapely
-| fiona
-| landsat
-| geomesa
-| opendronemap
-| geodocker-cluster
+| pdal | Hub | Maintainer | Link | goals | License | Base | Comments |
+| saga | Hub | Maintainer | Link | goals | License | Base | Comments |
+| grass | Hub | Maintainer | Link | goals | License | Base | Comments |
+| opticks | Hub | Maintainer | Link | goals | License | Base | Comments |
+| cartodb | Hub | Maintainer | Link | goals | License | Base | Comments |
+| nominatim | `helvalius/nominatim-docker-development` | helvalius, 3rd party | https://github.com/helvalius/nominatim-docker | builds current master > development | - | `ubuntu:14.04` | includes PG database and apache2 |
+| nominatim | `mediagis/nominatim` | [winsento](https://github.com/winsento)/mediagis, 3rd party | https://github.com/mediagis/nominatim-docker | "100% working container" | - | `ubuntu:trusty` | fork by [cartography](https://github.com/cartography/nominatim-docker), test data is Monaco |
+| osmtools | `mediagis/osmtools` | [winsento](https://github.com/winsento)/mediagis, 3rd party | https://github.com/mediagis/osmtools | package CLI tools osmconvert, osmfilter, osmupdate | - | `ubuntu:latest` | fork by [cartography](https://hub.docker.com/r/cartography/osmtools/) |
+| orsm | Hub | Maintainer | Link | goals | License | Base | Comments |
+| osrm (Frontend, Backend) | `cartography/osrm-backend-docker` and `docker pull cartography/osrm-frontend-docker` | Project-OSRM | http://project-osrm.org/ | - | LICENSE.txt | `ubuntu:trusty` | untested, documentation seems good |
+| osmosis | Hub | Maintainer | Link | goals | License | Base | Comments |
+| osm2pgsql | Hub | Maintainer | Link | goals | License | Base | Comments |
+| r-spatial | Hub | Maintainer | Link | goals | License | Base | Comments |
+| neo4j-spatial | Hub | Maintainer | Link | goals | License | Base | Comments |
+| ckan-spatial | Hub | Maintainer | Link | goals | License | Base | Comments |
+| ubuntugis-docker | Hub | Maintainer | Link | goals | License | Base | Comments |
+| elasticsearch | Hub | Maintainer | Link | goals | License | Base | Comments |
+| mongodb | Hub | Maintainer | Link | goals | License | Base | Comments |
+| mapnik | Hub | Maintainer | Link | goals | License | Base | Comments |
+| sahana | Hub | Maintainer | Link | goals | License | Base | Comments |
+| geonode | Hub | Maintainer | Link | goals | License | Base | Comments |
+| geosuite | Hub | Maintainer | Link | goals | License | Base | Comments |
+| landsat-base | Hub | Maintainer | Link | goals | License | Base | Comments |
+| cesium terrain server | Hub | Maintainer | Link | goals | License | Base | Comments |
+| geonetwork | Hub | Maintainer | Link | goals | License | Base | Comments |
+| shapely | Hub | Maintainer | Link | goals | License | Base | Comments |
+| fiona | Hub | Maintainer | Link | goals | License | Base | Comments |
+| landsat | Hub | Maintainer | Link | goals | License | Base | Comments |
+| geomesa | Hub | Maintainer | Link | goals | License | Base | Comments |
+| opendronemap | Hub | Maintainer | Link | goals | License | Base | Comments |
+| geodocker-cluster | Hub | Maintainer | Link | goals | License | Base | Comments |
 
-## Projects with (many) more images
+## Projects with (many) more images, only the most downloaded checked
 
 - GDAL: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=gdal&starCount=0>
+- nominatim: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=1&q=nominatim&starCount=0>
+
+## Seen but sorted out
+
+- https://hub.docker.com/r/kaiserpelagic/gdal-tile/ (no docs)
+- https://hub.docker.com/r/jamesshoebox/nominatim-web/ (no Dockerfile)
+- https://hub.docker.com/r/nicopace/nominatim-docker/ (did not start properly)
+- https://hub.docker.com/r/tdgp/gdal/ (no Dockerfile)
+- https://hub.docker.com/r/ordnancesurvey/nominatim-runner/ (no instructions, GitHub repo is gone)
+
+## High level projects with some geo/GIS relation
+
+- R: [Rocker](https://hub.docker.com/r/rocker)
 
 ## Sources
 
