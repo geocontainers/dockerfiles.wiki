@@ -6,7 +6,7 @@
 - test image, if it runs and test in docs work, add it
 
 | Project | Image on Hub | Maintainer | Link | Specific goals / target users? | License | Base image | Comments |
-| --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | degree | `...` | Degree TMC | https://github.com/tfr42/deegree-docker | - | NA | `tomcat:8-jre7` and `java:8` (which is `debian:jessie`) | aslo docker-compose with PostGIS, [extensive docs from FOSS4G '16](https://docs.google.com/document/d/1DEcTxNKMtJD3LjONKz4O9umowTh3KnMfDB4cuDYBGfI/edit#heading=h.c7bibbfs1pv) |
 | PostGIS | Hub | Maintainer | Link | goals | License | Base | Comments |
 | qgis | Hub | Maintainer | Link | goals | License | Base | Comments |
@@ -25,7 +25,7 @@
 | gdal | `spara/gdal_ef` | independent | https://github.com/spara/gdal-docker | demo FOSS4G-NA 2016 | - | `ubuntu:trusty` | - |
 | pdal | Hub | Maintainer | Link | goals | License | Base | Comments |
 | saga | Hub | Maintainer | Link | goals | License | Base | Comments |
-| grass | Hub | Maintainer | Link | goals | License | Base | Comments |
+| grass | docker pull geodata/grass | Maintainer | Link | goals | License | Base | Comments |
 | opticks | Hub | Maintainer | Link | goals | License | Base | Comments |
 | cartodb | Hub | Maintainer | Link | goals | License | Base | Comments |
 | nominatim | `helvalius/nominatim-docker-development` | helvalius, 3rd party | https://github.com/helvalius/nominatim-docker | builds current master > development | - | `ubuntu:14.04` | includes PG database and apache2 |
@@ -67,6 +67,7 @@
 - https://hub.docker.com/r/nicopace/nominatim-docker/ (did not start properly)
 - https://hub.docker.com/r/tdgp/gdal/ (no Dockerfile)
 - https://hub.docker.com/r/ordnancesurvey/nominatim-runner/ (no instructions, GitHub repo is gone)
+- https://github.com/geo-data/openstreetmap-website-docker (old!)
 
 ## High level projects with some geo/GIS relation
 
