@@ -1,6 +1,6 @@
-| Project | Link | Specific goals / target users? | License | Base image | Comments |
+| Project | Image on Hub | Maintainer | Link | Specific goals / target users? | License | Base image | Comments |
 | --- | --- | --- | --- | --- | --- |
-| degree | https://github.com/tfr42/deegree-docker | - | NA | tomcat:8-jre7 and java:8 (debian:jessie) | docker-compose with PostGIS |
+| degree | ,,, | Degree TMC | https://github.com/tfr42/deegree-docker | - | NA | tomcat:8-jre7 and java:8 (debian:jessie) | docker-compose with PostGIS |
 | PostGIS |  
 | qgis
 | postgres/postGIS
@@ -14,7 +14,7 @@
 | geoblacklight
 | orfeo
 | imagemagick
-| gdal
+| gdal | `geodata/gdal` | 
 | pdal
 | saga
 | grass
