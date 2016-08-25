@@ -2,7 +2,7 @@
 
 - search (Google, Docker Hub, GitHub) for "geo" or "gis" of "foss4g" and "Docker"
 - Is Dockerfile available? if yes, then ...
-- check documentation - if it exists (e.g. non-empty description on Hub, link to GitHub with README, ...) and suffices to execute and check the image, then ...
+- check documentation - if it exists (e.g. non-empty description on Hub, link to GitHub with README, license as LICENSE txt file or better within Hub's description ...) and suffices to execute and check the image, then ...
 - test image, if it runs and test in docs work, add it
 
 | Project | Image on Hub | Maintainer | Link | Specific goals / target users? | License | Base image | Comments |
@@ -52,12 +52,10 @@
 | geosuite | Hub | Maintainer | Link | goals | License | Base | Comments |
 | landsat-base | Hub | Maintainer | Link | goals | License | Base | Comments |
 | cesium terrain server and cesium.js | `geodata/cesium-terrain-server` | [GeoData Institute](https://github.com/geo-data), 3rd party  | https://github.com/geo-data/cesium-terrain-server | goals | - | Base | good documentation, untested because tiles must be created first |
-| GeoNetwork | Hub | Maintainer | Link | goals | License | Base | Comments |
-| shapely | Hub | Maintainer | Link | goals | License | Base | Comments |
-| fiona | Hub | Maintainer | Link | goals | License | Base | Comments |
-| landsat | Hub | Maintainer | Link | goals | License | Base | Comments |
-| geomesa | Hub | Maintainer | Link | goals | License | Base | Comments |
-| opendronemap | Hub | Maintainer | Link | goals | License | Base | Comments |
+| GeoNetwork | `geonetwork/geonetwork` | geonetwork | https://github.com/geonetwork/core-geonetwork/tree/develop/docker | - | - | `tomcat:8.0` | not well documented, though mainted by original devs; open at `<ip>:8080/geonetwork` |
+| GeoNetwork | `oscarfonts/geonetwork` | Oscar Fonts (geomati.co) | https://github.com/oscarfonts/docker-geonetwork | goals | - | `tomcat:8-jre8` | reasonable documetation, newer fork of [elitojordan](https://hub.docker.com/r/eliotjordan/geonetwork-docker/), open at <http://localhost:8888/geonetwork> |
+| landsat-util | `developmentseed/landsat-util` | [developmentseed](https://developmentseed.org/) | https://pythonhosted.org/landsat-util/installation.html?highlight=docker#docker | goals | - | `ubuntu:14.04` | has several related images, see <https://hub.docker.com/u/developmentseed/> |
+| opendronemap | `opendronemap/opendronemap` | [OpenDroneMap](https://github.com/OpenDroneMap) | https://github.com/OpenDroneMap/OpenDroneMap | OpenDroneMap is a tool to postprocess drone, balloon, kite, and street view data to geographic data. | - | `ubuntu:14.04` | not tested, but good documentation available |
 | geodocker-cluster | Hub | Maintainer | Link | goals | License | Base | Comments |
 | geomajas | Hub | Maintainer | Link | goals | License | Base | Comments |
 | GeoMOOSE | Hub | Maintainer | Link | goals | License | Base | Comments |
@@ -68,9 +66,13 @@
 | FDO | Hub | Maintainer | Link | goals | License | Base | Comments |
 | GEOS | Hub | Maintainer | Link | goals | License | Base | Comments |
 | OSSIM | Hub | Maintainer | Link | goals | License | Base | Comments |
+
 | pycsw | Hub | Maintainer | Link | goals | License | Base | Comments |
-| istSOS | Hub | Maintainer | Link | goals | License | Base | Comments |
-| PyWPS | `NA` | - | - | - | - | - |  |
+| pycsw | Hub | Maintainer | Link | goals | License | Base | Comments |
+| pycsw | Hub | Maintainer | Link | goals | License | Base | Comments |
+| pycsw | Hub | Maintainer | Link | goals | License | Base | Comments |
+
+
 | Zoo-Project | Hub | Maintainer | Link | goals | License | Base | Comments |
 | Team Engine | Hub | Maintainer | Link | goals | License | Base | Comments |
 | MetaCRS | Hub | Maintainer | Link | goals | License | Base | Comments |
@@ -106,17 +108,23 @@
 - https://hub.docker.com/r/massimo1962/ckan-spatial/ (no Dockerfile, coarse instructions)
 - https://hub.docker.com/r/agrian/ubuntugis/~/dockerfile/ (coarse instructions, actually not using ubuntugis)
 - https://hub.docker.com/r/turnkeylinux/sahana-eden-14.1/ (and other repos under the same username) - see https://www.turnkeylinux.org/blog/14.0-optimized-builds-pt2-proxmox-opennode-docker#docker (no Dockerfile)
+- https://hub.docker.com/r/segoerke (Sebastian Goerke) has geonetwork, geoserver, but no Dockerfiles
+- https://hub.docker.com/r/jusabatier/georchestra_geonetwork/ (warfiles are mounted at build time - not transferable, not documented)
 
 ## TODO (help welcome!)
 
+- landsat stuff, see <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=landsat&starCount=0>
 - PyWPS, see start at 
 - https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=python+geo&starCount=0
 - https://www.locationtech.org/list-of-projects
+- geomesa - https://locationtech.org/mhonarc/lists/geomesa-users/msg00686.html and https://hub.docker.com/r/jamesmcclain/geomesa/ could be starting points
+- **whole of quai.io**
 
-## Images with some geo/GIS relation
+## Images and organiatsations with geo/GIS relation
 
 - R: [Rocker](https://hub.docker.com/r/rocker)
 - Geospatial Jupyter: <https://hub.docker.com/r/weihanglo/geo-jupyter/>
+- [GeoDocker Cluster](https://github.com/geodocker/geodocker) is a collection of Docker images encapsulating a distributed geo-processing platform based on GeoTrellis, GeoMesa, and GeoWave. Images are [on quay.io](https://quay.io/organization/geodocker).
 
 ## Sources
 
