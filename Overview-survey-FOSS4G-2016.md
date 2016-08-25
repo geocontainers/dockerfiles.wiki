@@ -54,6 +54,12 @@
 | geomesa | Hub | Maintainer | Link | goals | License | Base | Comments |
 | opendronemap | Hub | Maintainer | Link | goals | License | Base | Comments |
 | geodocker-cluster | Hub | Maintainer | Link | goals | License | Base | Comments |
+| geomajas | Hub | Maintainer | Link | goals | License | Base | Comments |
+
+| pdal | Hub | Maintainer | Link | goals | License | Base | Comments |
+| pdal | Hub | Maintainer | Link | goals | License | Base | Comments |
+| pdal | Hub | Maintainer | Link | goals | License | Base | Comments |
+| pdal | Hub | Maintainer | Link | goals | License | Base | Comments |
 
 ## Projects with (many) more images, only the most downloaded checked
 
