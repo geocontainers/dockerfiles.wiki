@@ -7,7 +7,7 @@
 
 | Project | Image on Hub | Maintainer | Link | Specific goals / target users? | License | Base image | Comments |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| degree | `...` | Degree TMC | https://github.com/tfr42/deegree-docker | - | NA | `tomcat:8-jre7` and `java:8` (which is `debian:jessie`) | aslo docker-compose with PostGIS, [extensive docs from FOSS4G '16](https://docs.google.com/document/d/1DEcTxNKMtJD3LjONKz4O9umowTh3KnMfDB4cuDYBGfI/edit#heading=h.c7bibbfs1pv) |
+| degree | `tfr42/deegree` | Degree TMC | https://github.com/tfr42/deegree-docker | - | NA | `tomcat:8-jre7` and `java:8` (which is `debian:jessie`) | aslo docker-compose with PostGIS, [extensive docs from FOSS4G '16](https://docs.google.com/document/d/1DEcTxNKMtJD3LjONKz4O9umowTh3KnMfDB4cuDYBGfI/edit#heading=h.c7bibbfs1pv) |
 | PostGIS | `mdillon/postgis` | Mike Dillon/Appropriate Computing | https://github.com/md5/docker-postgis | - | file `LICENSE` | `postgres:9.5` | simple and good |
 | PostGIS | `neowaylabs/postgis` | NeowayLabs, 3rd party | https://github.com/NeowayLabs/docker-postgis | goals | License | `neowaylabs/baseimage` | install from http://apt.postgresql |
 | PostGIS | `camptocamp/postgis` | capmtocamp, 3rd party | https://github.com/camptocamp/docker-postgis | base image for own config | - | `postgres:9.5` | installs from sources, documentation recommends usage as a base image |
@@ -19,9 +19,9 @@
 | QGIS MapServer + web client | `opengisch/qgis-server-webclient` | opengis.ch, 3rd party | https://github.com/opengisch/docker-qgis-server-webclient | goals | - | `debian:stable` | [QGIS community is on Docker Hub](https://hub.docker.com/u/qgis/ but not with a QGIS image |
 | QGIS Server | `kartoza/qgis-server` | kartoza, 3rd party | https://github.com/kartoza/docker-qgis-server | A simple docker container that runs QGIS Server | - | `kartoza/qgis-desktop` |  |
 | postgres/postGIS | Hub | Maintainer | Link | goals | License | Base | Comments |
-| GeoServer | `winsent/geoserver` | [winsento](https://github.com/winsento)/"ololoteam", independent | https://bitbucket.org/ololoteam/geoserver-docker | unclear - production? | - | | uses Oracle Java |
+| GeoServer | `winsent/geoserver` | [winsento](https://github.com/winsento)/"ololoteam", independent | https://bitbucket.org/ololoteam/geoserver-docker | unclear - production? | - | | uses Oracle Java; well documented |
 | MapServer | `geodata/mapserver` | [GeoData Institute](https://github.com/geo-data), 3rd party  | https://github.com/geo-data/mapserver-docker | mapserver with a "broad range of options enabled including a comprehensive GDAL library" | - | `geodata/gdal:latest` | good instructions |
-| geogig | `kartoza/geogig` | kartoza/Tim Sutton, 3rd party | https://github.com/kartoza/docker-geogig | ? | - | `ubuntu:14.04` | untested |
+| geogig | `kartoza/geogig` | kartoza/Tim Sutton, 3rd party | https://github.com/kartoza/docker-geogig | ? | - | `ubuntu:14.04` | clear instructions; untested |
 | geogig server and cli | `jasoncallaway/geogig-server` and `jasoncallaway/geogig-cli` | Jason Callaway, 3rd party | https://github.com/jason-callaway | ? | - | `centos:latest` | under development, untested |
 | tileserver-mapnik | `klokantech/tileserver-mapnik` | [klokantech](https://hub.docker.com/u/klokantech/) | https://github.com/klokantech/tileserver-mapnik | Mapnik based map tileserver generating raster tiles from MapBox Studio project & custom vector tiles | file `License` | `node:0.10` | installation instructions just refer to the Dockerfile - nice! see [instructions by osm2vectortiles](http://osm2vectortiles.org/docs/serve-raster-tiles-docker) |
 | gdal | `geodata/gdal` | [GeoData Institute](https://github.com/geo-data), 3rd party | https://github.com/geo-data/gdal-docker | build specific versions of gdal from source, see [tags](https://hub.docker.com/r/geodata/gdal/tags/) | - | `ubuntu:trusty` | some forks, e.g. [geometalab](https://hub.docker.com/r/geometalab/gdal-debian/), compare on GitHub before use |
@@ -72,7 +72,8 @@
 | osm2vectortiles | multiple | [osm2vectortiles](http://osm2vectortiles.org/) | https://hub.docker.com/r/osm2vectortiles/ | - | - | multiple | see also tileserver-mapnik by klokantech |
 | mapcache | `pamtrak06/mapcache-ubuntu14.04` | - | https://github.com/pamtrak06/mapcache-ubuntu14.04 | - | - | `pamtrak06/ubuntu14.04-apache2-python` | ... untested |
 | mapcache | `camptocamp/mapcache` | [camptocamp](https://github.com/camptocamp) | https://github.com/camptocamp/docker-mapcache | - | - | `` | ... untested |
-| geoblacklight | `geoblacklight/geoblacklight` | [GeoBlacklight](http://geoblacklight.org) | https://github.com/geoblacklight/geoblacklight-docker | goals | License | Base | good instructions, including image with test data; see also [docker-compose configuration](https://hub.docker.com/r/geoblacklight/geoserver/) |
+| geoblacklight | `geoblacklight/geoblacklight` | [GeoBlacklight](http://geoblacklight.org) | https://github.com/geoblacklight/geoblacklight-docker | - | - | `rails:4.2.3` | detailed instructions, including image with test data; see also [docker-compose configuration](https://hub.docker.com/r/geoblacklight/geoserver/) and open at http://localhost/catalog |
+| Jupyter Notebook | `dcal12/python-geospatial` | Doug Callaway/DCAL12 |  https://github.com/DCAL12/docker-python-geospatial | - | `jupyter/base-notebook:latest` | works, very small dockerfile but lacks docs/examples |
 
 ## Projects with (many) more images, only the most downloaded/starred were checked
 
@@ -110,14 +111,14 @@
 
 ## TODO (help welcome!)
 
+- https://hub.docker.com/u/gisjedi/
 - landsat stuff, see <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=landsat&starCount=0>
-- PyWPS, see start at 
-- https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=python+geo&starCount=0
+- Python geo: https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=python+geo&starCount=0
 - https://www.locationtech.org/list-of-projects
 - geomesa - https://locationtech.org/mhonarc/lists/geomesa-users/msg00686.html and https://hub.docker.com/r/jamesmcclain/geomesa/ could be starting points
 - **whole of quai.io**
 
-## Images and organiatsations with geo/GIS relation
+## Images and organisations with geo/GIS relation
 
 - R: [Rocker](https://hub.docker.com/r/rocker)
 - Geospatial Jupyter: <https://hub.docker.com/r/weihanglo/geo-jupyter/>
