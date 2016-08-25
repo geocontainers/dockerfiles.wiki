@@ -23,11 +23,11 @@
 | MapServer | `geodata/mapserver` | [GeoData Institute](https://github.com/geo-data), 3rd party  | https://github.com/geo-data/mapserver-docker | mapserver with a "broad range of options enabled including a comprehensive GDAL library" | - | `geodata/gdal:latest` | good instructions |
 | geogig | `kartoza/geogig` | kartoza/Tim Sutton, 3rd party | https://github.com/kartoza/docker-geogig | ? | - | `ubuntu:14.04` | untested |
 | geogig server and cli | `jasoncallaway/geogig-server` and `jasoncallaway/geogig-cli` | Jason Callaway, 3rd party | https://github.com/jason-callaway | ? | - | `centos:latest` | under development, untested |
-| tileserver-mapnik | `klokantech/tileserver-mapnik` | [klokantech](https://hub.docker.com/u/klokantech/) | https://github.com/klokantech/tileserver-mapnik | Mapnik based map tileserver generating raster tiles from MapBox Studio project & custom vector tiles | file `License` | `node:0.10` | installation instructions just refer to the Dockerfile - nice! see instructions <http://osm2vectortiles.org/docs/serve-raster-tiles-docker/> |
+| tileserver-mapnik | `klokantech/tileserver-mapnik` | [klokantech](https://hub.docker.com/u/klokantech/) | https://github.com/klokantech/tileserver-mapnik | Mapnik based map tileserver generating raster tiles from MapBox Studio project & custom vector tiles | file `License` | `node:0.10` | installation instructions just refer to the Dockerfile - nice! see [instructions by osm2vectortiles](http://osm2vectortiles.org/docs/serve-raster-tiles-docker) |
 | gdal | `geodata/gdal` | [GeoData Institute](https://github.com/geo-data), 3rd party | https://github.com/geo-data/gdal-docker | build specific versions of gdal from source, see [tags](https://hub.docker.com/r/geodata/gdal/tags/) | - | `ubuntu:trusty` | some forks, e.g. [geometalab](https://hub.docker.com/r/geometalab/gdal-debian/), compare on GitHub before use |
 | gdal | `spara/gdal_ef` | 3rd party | https://github.com/spara/gdal-docker | demo FOSS4G-NA 2016 | - | `ubuntu:trusty` | - |
 | Cartaro | `geops/cartaro` | [Cartaro]() | https://www.drupal.org/node/2579221 | - | - | `` | good docs, works |
-| pdal | `` | PDAL maintainers | www.pdal.io/workshop/docker.html | PDAL stands on the shoulders of giants. It uses GDAL, GEOS, and many other dependencies. Because of this, it is very challenging to build it yourself. We could easily burn an entire workshop learning the esoteric build miseries of PDAL and all of its dependencies. Fortunately, Docker will allow us to use a fully-featured known configuration to run our examples and exercises without having to suffer so much. | License | `pdal/dependencies`, [which is based on](https://github.com/PDAL/PDAL/blob/master/scripts/docker/dependencies/Dockerfile) `ubuntu:15.04` | great docs; build libs from source;  |
+| pdal | `pdal/pdal` | PDAL maintainers | www.pdal.io/workshop/docker.html | PDAL stands on the shoulders of giants. It uses GDAL, GEOS, and many other dependencies. Because of this, it is very challenging to build it yourself. We could easily burn an entire workshop learning the esoteric build miseries of PDAL and all of its dependencies. Fortunately, Docker will allow us to use a fully-featured known configuration to run our examples and exercises without having to suffer so much. | License | `pdal/dependencies`, [which is based on](https://github.com/PDAL/PDAL/blob/master/scripts/docker/dependencies/Dockerfile) `ubuntu:15.04` | great docs; build libs from source;  |
 | saga | `ntonshevtsov/saga-gis` |  | - | - | - | `-` | no Dockerfile, but works! Use `xhost +` before and `xhost -` after |
 | grass | `geodata/grass` | [GeoData Institute](https://github.com/geo-data), 3rd party | https://github.com/geo-data/grass-docker | specific subservsion version of grass compiled against specific gdal version | - | `ubuntu:trusty` | good instructions for usage and build, GRASS is build outside of container, see Makefile in repo |
 | opticks | `toddstavish/opticks` | Todd Stavish | https://github.com/toddstavish/Dockerfiles | - | - | `ubuntu:15.04` | run with `docker run -i -t -v /tmp/.X11-unix:/tmp/.X11-unix -e DISPLAY=unix$DISPLAY -v $(pwd)/tmp:/home/data toddstavish/opticks` |
@@ -69,18 +69,10 @@
 | 52°North WPS | `geocontainers/52n-wps` | [Geocontainers](http://geocontainers.org/) | https://github.com/geocontainers/dockerfiles/tree/master/52n-wps | ? | - | `tomcat:9` | - |
 | 52°North SOS | Hub | Maintainer | Link | goals | License | Base | only makes sense when using compose file, which includes PostGIS, work in progess at <https://github.com/geocontainers/dockerfiles/issues/4> |
 | epsg.io | `klokantech/epsg.io` | [klokantech](https://hub.docker.com/u/klokantech/) | https://github.com/klokantech/epsg.io | - | file `LICENSE` | `klokantech/gdal:1.11` | Run with `-p 8080:8080` to open at <http://localhost:8080/> Run a clone in you local network |
-
-| osm2vectortiles | Hub | Maintainer | Link | goals | License | Base | see also tileserver-mapnik by klokantech |
-https://hub.docker.com/r/osm2vectortiles
-
-| mapsherpa | Hub | Maintainer | Link | goals | License | Base | Comments |
-https://hub.docker.com/u/mapsherpa/
-
-| mapcache | Hub | Maintainer | Link | goals | License | Base | Comments |
-https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=mapcache&starCount=0
-
-| geoblacklight | Hub | Maintainer | Link | goals | License | Base | Comments |
-https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=geoblacklight&starCount=0
+| osm2vectortiles | multiple | [osm2vectortiles](http://osm2vectortiles.org/) | https://hub.docker.com/r/osm2vectortiles/ | - | - | multiple | see also tileserver-mapnik by klokantech |
+| mapcache | `pamtrak06/mapcache-ubuntu14.04` | - | https://github.com/pamtrak06/mapcache-ubuntu14.04 | - | - | `pamtrak06/ubuntu14.04-apache2-python` | ... untested |
+| mapcache | `camptocamp/mapcache` | [camptocamp](https://github.com/camptocamp) | https://github.com/camptocamp/docker-mapcache | - | - | `` | ... untested |
+| geoblacklight | `geoblacklight/geoblacklight` | [GeoBlacklight](http://geoblacklight.org) | https://github.com/geoblacklight/geoblacklight-docker | goals | License | Base | good instructions, including image with test data; see also [docker-compose configuration](https://hub.docker.com/r/geoblacklight/geoserver/) |
 
 ## Projects with (many) more images, only the most downloaded/starred were checked
 
@@ -113,6 +105,7 @@ https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=g
 - https://hub.docker.com/r/jusabatier/georchestra_geonetwork/ (warfiles are mounted at build time - not transferable, not documented)
 - https://hub.docker.com/r/ioos/catalog-docker-pycsw/ by [IOOS](https://ioos.us/) (no docs; tailored to IOOS deployment, also CKAN as base image...)
 - https://github.com/GeographicaGS/Docker-PyCSW (not on Docker Hub)
+- https://hub.docker.com/u/mapsherpa/ (no Dockerfiles, not documentation)
 
 
 ## TODO (help welcome!)
