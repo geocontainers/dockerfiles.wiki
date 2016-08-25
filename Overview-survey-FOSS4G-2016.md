@@ -8,8 +8,16 @@
 | Project | Image on Hub | Maintainer | Link | Specific goals / target users? | License | Base image | Comments |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | degree | `...` | Degree TMC | https://github.com/tfr42/deegree-docker | - | NA | `tomcat:8-jre7` and `java:8` (which is `debian:jessie`) | aslo docker-compose with PostGIS, [extensive docs from FOSS4G '16](https://docs.google.com/document/d/1DEcTxNKMtJD3LjONKz4O9umowTh3KnMfDB4cuDYBGfI/edit#heading=h.c7bibbfs1pv) |
-| PostGIS | Hub | Maintainer | Link | goals | License | Base | Comments |
-| QGIS | Hub | Maintainer | Link | goals | License | Base | Comments |
+| PostGIS | `mdillon/postgis` | Mike Dillon/Appropriate Computing | https://github.com/md5/docker-postgis | - | file `LICENSE` | `postgres:9.5` | simple and good |
+| PostGIS | `neowaylabs/postgis` | NeowayLabs, 3rd party | https://github.com/NeowayLabs/docker-postgis | goals | License | `neowaylabs/baseimage` | install from http://apt.postgresql |
+| PostGIS | `camptocamp/postgis` | capmtocamp, 3rd party | https://github.com/camptocamp/docker-postgis | base image for own config | - | `postgres:9.5` | installs from sources, documentation recommends usage as a base image |
+| PostGIS | `kartoza/postgis` | kartoza/Tim Sutton, 3rd party | https://github.com/kartoza/docker-postgis | Ready to run PostGIS geospatial databaseg | - | `debian:stable` | installs from http://apt.postgresql |
+| QGIS Desktop | `kartoza/qgis-desktop` | kartoza/Tim Sutton, 3rd party | https://github.com/kartoza/docker-qgis-desktop | complete replacement for usage on Desktop, see <http://kartoza.com/qgis-desktop-in-docker/> | - | `kartoza/qgis-base` | good instructions, including docker-compose with a postgis server; [QGIS community is on Docker Hub](https://hub.docker.com/u/qgis/ but not with a QGIS image |
+| QGIS Server | `kartoza/qgis-server` | kartoza/Tim Sutton | https://github.com/kartoza/docker-qgis-server | comlete replacement for usage on Desktop, see <http://kartoza.com/qgis-desktop-in-docker/> | - | `kartoza/qgis-desktop` | good instructions |
+| QGIS Desktop | `timcera/qgis-desktop-ubuntu` | timcera, 3rd party | https://github.com/timcera/qgis-desktop-ubuntu | "Instead of compiling, this image is [..] latest QGIS" | - | `ubuntu:xenial` and UbuntuGIS repos | instructions for run script including mounting as setting user, untested but looks promising |
+| QGIS Desktop | `elpaso/qgis-testing-environment` | elpase, 3rd party | - | Simple container for testing QGIS Desktop and for executing unit tests inside a real QGIS instance | - | ? | incl. instructions for running on Travis, uses xhost forwarding (dont forget to `xhost -` when youre done) |
+| QGIS MapServer + web client | `opengisch/qgis-server-webclient` | opengis.ch, 3rd party | https://github.com/opengisch/docker-qgis-server-webclient | goals | - | `debian:stable` | [QGIS community is on Docker Hub](https://hub.docker.com/u/qgis/ but not with a QGIS image |
+| QGIS Server | `kartoza/qgis-server` | kartoza, 3rd party | https://github.com/kartoza/docker-qgis-server | A simple docker container that runs QGIS Server | - | `kartoza/qgis-desktop` |  |
 | postgres/postGIS | Hub | Maintainer | Link | goals | License | Base | Comments |
 | GeoServer | `winsent/geoserver` | [winsento](https://github.com/winsento)/"ololoteam", independent | https://bitbucket.org/ololoteam/geoserver-docker | unclear - production? | - | | uses Oracle Java |
 | MapServer | `geodata/mapserver` | [GeoData Institute](https://github.com/geo-data), 3rd party  | https://github.com/geo-data/mapserver-docker | mapserver with a "broad range of options enabled including a comprehensive GDAL library" | - | `geodata/gdal:latest` | good instructions |
@@ -73,10 +81,12 @@
 | Team Engine | Hub | Maintainer | Link | goals | License | Base | Comments |
 | MetaCRS | Hub | Maintainer | Link | goals | License | Base | Comments |
 
-## Projects with (many) more images, only the most downloaded checked
+## Projects with (many) more images, only the most downloaded/starred were checked
 
 - GDAL: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=gdal&starCount=0>
 - nominatim: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=1&q=nominatim&starCount=0>
+- QGIS: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=qgis&starCount=1>
+- PostGIS: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=postgis&starCount=0>
 
 ## Seen but sorted out
 
@@ -87,6 +97,8 @@
 - https://hub.docker.com/r/ordnancesurvey/nominatim-runner/ (no instructions, GitHub repo is gone)
 - https://github.com/geo-data/openstreetmap-website-docker (old!)
 - https://hub.docker.com/r/radiantbluetechnologies/rialto-cesium/ (could be interesting fork, but no usage instructions)
+- https://hub.docker.com/r/pamtrak06/grass7-ubuntu14.04/ (unclear why apache is needed, instructions end with docker exec - not well designed)
+- https://github.com/dit4c/dockerfile-dit4c-container-qgis (by [DIT4C](http://dit4c.github.io/), 3rd party, based on `dit4c/dit4c-container-x11:debian`, no README/usage instructions)
 
 ## TODO (help welcome!)
 
