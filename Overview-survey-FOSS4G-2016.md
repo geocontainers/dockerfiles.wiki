@@ -21,7 +21,8 @@
 | postgres/postGIS | Hub | Maintainer | Link | goals | License | Base | Comments |
 | GeoServer | `winsent/geoserver` | [winsento](https://github.com/winsento)/"ololoteam", independent | https://bitbucket.org/ololoteam/geoserver-docker | unclear - production? | - | | uses Oracle Java |
 | MapServer | `geodata/mapserver` | [GeoData Institute](https://github.com/geo-data), 3rd party  | https://github.com/geo-data/mapserver-docker | mapserver with a "broad range of options enabled including a comprehensive GDAL library" | - | `geodata/gdal:latest` | good instructions |
-| geogig | Hub | Maintainer | Link | goals | License | Base | Comments |
+| geogig | `kartoza/geogig` | kartoza/Tim Sutton, 3rd party | https://github.com/kartoza/docker-geogig | ? | - | `ubuntu:14.04` | untested |
+| geogig server and cli | `jasoncallaway/geogig-server` and `jasoncallaway/geogig-cli` | Jason Callaway, 3rd party | https://github.com/jason-callaway | ? | - | `centos:latest` | under development, untested |
 | tileserver-mapnik | Hub | Maintainer | Link | goals | License | Base | Comments |
 | osm2vectortiles | Hub | Maintainer | Link | goals | License | Base | Comments |
 | mapsherpa | Hub | Maintainer | Link | goals | License | Base | Comments |
@@ -87,6 +88,7 @@
 - nominatim: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=1&q=nominatim&starCount=0>
 - QGIS: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=qgis&starCount=1>
 - PostGIS: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=postgis&starCount=0>
+- tileserver-mapnik: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=mapnik&starCount=0>
 
 ## Seen but sorted out
 
