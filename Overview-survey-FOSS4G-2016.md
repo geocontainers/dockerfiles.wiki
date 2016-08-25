@@ -111,18 +111,25 @@
 
 ## TODO (help welcome!)
 
+- SciDB: https://github.com/albhasan/docker_scidb
 - https://hub.docker.com/u/gisjedi/
 - landsat stuff, see <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=landsat&starCount=0>
 - Python geo: https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=python+geo&starCount=0
 - https://www.locationtech.org/list-of-projects
 - geomesa - https://locationtech.org/mhonarc/lists/geomesa-users/msg00686.html and https://hub.docker.com/r/jamesmcclain/geomesa/ could be starting points
 - **whole of quai.io**
+- GRASS with UI, see https://github.com/wenzeslaus/grass-gis-docker
 
 ## Images and organisations with geo/GIS relation
 
 - R: [Rocker](https://hub.docker.com/r/rocker)
 - Geospatial Jupyter: <https://hub.docker.com/r/weihanglo/geo-jupyter/>
 - [GeoDocker Cluster](https://github.com/geodocker/geodocker) is a collection of Docker images encapsulating a distributed geo-processing platform based on GeoTrellis, GeoMesa, and GeoWave. Images are [on quay.io](https://quay.io/organization/geodocker).
+
+## docker-compose configurations
+
+- https://github.com/gisjedi/docker-compose-modis
+- https://github.com/gisjedi/docker-compose-geodata
 
 ## Sources
 
