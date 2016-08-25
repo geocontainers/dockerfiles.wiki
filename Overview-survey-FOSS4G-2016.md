@@ -24,26 +24,35 @@
 | geogig | `kartoza/geogig` | kartoza/Tim Sutton, 3rd party | https://github.com/kartoza/docker-geogig | ? | - | `ubuntu:14.04` | untested |
 | geogig server and cli | `jasoncallaway/geogig-server` and `jasoncallaway/geogig-cli` | Jason Callaway, 3rd party | https://github.com/jason-callaway | ? | - | `centos:latest` | under development, untested |
 | tileserver-mapnik | `klokantech/tileserver-mapnik` | [klokantech](https://hub.docker.com/u/klokantech/) | https://github.com/klokantech/tileserver-mapnik | Mapnik based map tileserver generating raster tiles from MapBox Studio project & custom vector tiles | file `License` | `node:0.10` | installation instructions just refer to the Dockerfile - nice! see instructions <http://osm2vectortiles.org/docs/serve-raster-tiles-docker/> |
+
 | osm2vectortiles | Hub | Maintainer | Link | goals | License | Base | see also tileserver-mapnik by klokantech |
+
 | mapsherpa | Hub | Maintainer | Link | goals | License | Base | Comments |
+
 | mapcache | Hub | Maintainer | Link | goals | License | Base | Comments |
+
 | geoblacklight | Hub | Maintainer | Link | goals | License | Base | Comments |
-| Orfeo ToolBox (OTB) | Hub | Maintainer | Link | goals | License | Base | Comments |
-| imagemagick | Hub | Maintainer | Link | goals | License | Base | Comments |
+
 | gdal | `geodata/gdal` | [GeoData Institute](https://github.com/geo-data), 3rd party | https://github.com/geo-data/gdal-docker | build specific versions of gdal from source, see [tags](https://hub.docker.com/r/geodata/gdal/tags/) | - | `ubuntu:trusty` | some forks, e.g. [geometalab](https://hub.docker.com/r/geometalab/gdal-debian/), compare on GitHub before use |
-| gdal | `spara/gdal_ef` | independent | https://github.com/spara/gdal-docker | demo FOSS4G-NA 2016 | - | `ubuntu:trusty` | - |
-| pdal | Hub | Maintainer | Link | goals | License | Base | Comments |
-| saga | Hub | Maintainer | Link | goals | License | Base | Comments |
+| gdal | `spara/gdal_ef` | 3rd party | https://github.com/spara/gdal-docker | demo FOSS4G-NA 2016 | - | `ubuntu:trusty` | - |
+| Cartaro | `geops/cartaro` | [Cartaro]() | https://www.drupal.org/node/2579221 | - | - | `` | good docs, works |
+| pdal | `` | PDAL maintainers | www.pdal.io/workshop/docker.html | PDAL stands on the shoulders of giants. It uses GDAL, GEOS, and many other dependencies. Because of this, it is very challenging to build it yourself. We could easily burn an entire workshop learning the esoteric build miseries of PDAL and all of its dependencies. Fortunately, Docker will allow us to use a fully-featured known configuration to run our examples and exercises without having to suffer so much. | License | `pdal/dependencies`, [which is based on](https://github.com/PDAL/PDAL/blob/master/scripts/docker/dependencies/Dockerfile) `ubuntu:15.04` | great docs; build libs from source;  |
+| saga | `ntonshevtsov/saga-gis` |  | - | - | - | `-` | no Dockerfile, but works! Use `xhost +` before and `xhost -` after |
 | grass | `geodata/grass` | [GeoData Institute](https://github.com/geo-data), 3rd party | https://github.com/geo-data/grass-docker | specific subservsion version of grass compiled against specific gdal version | - | `ubuntu:trusty` | good instructions for usage and build, GRASS is build outside of container, see Makefile in repo |
+
 | opticks | Hub | Maintainer | Link | goals | License | Base | Comments |
+
 | cartodb | Hub | Maintainer | Link | goals | License | Base | Comments |
+
 | nominatim | `helvalius/nominatim-docker-development` | helvalius, 3rd party | https://github.com/helvalius/nominatim-docker | builds current master > development | - | `ubuntu:14.04` | includes PG database and apache2 |
 | nominatim | `mediagis/nominatim` | [winsento](https://github.com/winsento)/mediagis, 3rd party | https://github.com/mediagis/nominatim-docker | "100% working container" | - | `ubuntu:trusty` | fork by [cartography](https://github.com/cartography/nominatim-docker), test data is in Monaco |
 | osmtools | `mediagis/osmtools` | [winsento](https://github.com/winsento)/mediagis, 3rd party | https://github.com/mediagis/osmtools | package CLI tools osmconvert, osmfilter, osmupdate | - | `ubuntu:latest` | fork by [cartography](https://hub.docker.com/r/cartography/osmtools/) |
-| orsm | Hub | Maintainer | Link | goals | License | Base | Comments |
 | osrm (Frontend, Backend) | `cartography/osrm-backend-docker` and `docker pull cartography/osrm-frontend-docker` | Project-OSRM | http://project-osrm.org/ | - | LICENSE.txt | `ubuntu:trusty` | untested, documentation seems good |
-| osmosis | Hub | Maintainer | Link | goals | License | Base | Comments |
-| osm2pgsql | Hub | Maintainer | Link | goals | License | Base | Comments |
+| osmosis | `farberg/openstreetmap-osmosis-docker` | Dennis Pfisterer | https://github.com/pfisterer/openstreetmap-osmosis-docker | - | - | `debian:jessie` | not much, but works |
+| osmosis | `ferimer/osmosis` | [Ferimer](https://ferimer.es/) | https://github.com/ferimer/docker-osmosis | - | - | `debian:latest` | not much, but works; "latest" tag missing, not well maintained |
+| osmosis + Jenkins | `henkel/jenkins-slave-osmosis` | Philipp Henkel | https://github.com/henkel/jenkins-slave-osmosis | presumably for automation? | - | `debian:latest` | untested (quite specific use case) |
+| osm2pgsql | `` | James Badger/openfirmware | https://github.com/openfirmware/docker-osm2pgsql | A Docker image with osm2pgsql, the tool for importing OpenStreetMap data into a Postgresql database. | - | `debian:wheezy` | [many images exist](https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=1&q=osm2pgsql&starCount=0), untested, could profit from docs including postgres |
+| OSM-ready postgres | `openfirmware/postgres-osm` | James Badger/openfirmware | https://github.com/openfirmware/docker-postgres-osm |The base postgres image from Docker with extensions for importing OpenStreetMap data. | - | `postgres:9.3.6` | README says it is unfinished |
 | r-spatial | `achubaty/r-spatial-base` and `achubaty/r-spatial-devel` | Alex Chubaty | https://github.com/achubaty/rocker-files | extend Rocker base image with spatial packages | License | `rocker/r-base:latest` respectively `rocker/r-devel:latest` |  |
 | neo4j-spatial | `jeffreyjharris/docker-neo4j-spatial` | Kenny Bastani, 3rd party | https://github.com/jeffreyjharris/docker-neo4j-spatial | goals | - | `java:openjdk-8-jdk` | open at <http://localhost:7474/browser/>; extension/fork of `kbastani/docker-neo4j` |
 | ubuntugis-docker | `javimarlop/ubuntugis-docker`  | Martinez-Lopez Javier, 3rd party | https://github.com/javimarlop/ubuntugis-docker | VM using Docker for Geospatial Analysis | - | `ubuntu:14.04` | untested; really installs a lot of stuff, not best use of Docker |
@@ -56,26 +65,15 @@
 | GeoNetwork | `oscarfonts/geonetwork` | Oscar Fonts (geomati.co) | https://github.com/oscarfonts/docker-geonetwork | goals | - | `tomcat:8-jre8` | reasonable documetation, newer fork of [elitojordan](https://hub.docker.com/r/eliotjordan/geonetwork-docker/), open at <http://localhost:8888/geonetwork> |
 | landsat-util | `developmentseed/landsat-util` | [developmentseed](https://developmentseed.org/) | https://pythonhosted.org/landsat-util/installation.html?highlight=docker#docker | goals | - | `ubuntu:14.04` | has several related images, see <https://hub.docker.com/u/developmentseed/> |
 | opendronemap | `opendronemap/opendronemap` | [OpenDroneMap](https://github.com/OpenDroneMap) | https://github.com/OpenDroneMap/OpenDroneMap | OpenDroneMap is a tool to postprocess drone, balloon, kite, and street view data to geographic data. | - | `ubuntu:14.04` | not tested, but good documentation available |
-| geodocker-cluster | Hub | Maintainer | Link | goals | License | Base | Comments |
-| geomajas | Hub | Maintainer | Link | goals | License | Base | Comments |
-| GeoMOOSE | Hub | Maintainer | Link | goals | License | Base | Comments |
-| Mapbender | Hub | Maintainer | Link | goals | License | Base | Comments |
-| MapBuilder | Hub | Maintainer | Link | goals | License | Base | Comments |
-| MapFish | Hub | Maintainer | Link | goals | License | Base | Comments |
-| gvSIG | Hub | Maintainer | Link | goals | License | Base | Comments |
-| FDO | Hub | Maintainer | Link | goals | License | Base | Comments |
-| GEOS | Hub | Maintainer | Link | goals | License | Base | Comments |
-| OSSIM | Hub | Maintainer | Link | goals | License | Base | Comments |
-
-| pycsw | Hub | Maintainer | Link | goals | License | Base | Comments |
-| pycsw | Hub | Maintainer | Link | goals | License | Base | Comments |
-| pycsw | Hub | Maintainer | Link | goals | License | Base | Comments |
-| pycsw | Hub | Maintainer | Link | goals | License | Base | Comments |
-
-
-| Zoo-Project | Hub | Maintainer | Link | goals | License | Base | Comments |
-| Team Engine | Hub | Maintainer | Link | goals | License | Base | Comments |
-| MetaCRS | Hub | Maintainer | Link | goals | License | Base | Comments |
+| GeoMOOSE | - | [GeoMOOSE](http://www.geomoose.org/) | https://github.com/geomoose/docker-geomoose | demo and [development environment](http://www.geomoose.org/releases/2.9.0.html#release) | MIT | `ubuntu:trusty` | must build yourself, but very good documentation |
+| MapFish Print | `unknownlighter/mapfish-print` | Maintainer | https://bitbucket.org/lighter/mapfish-print | - | - | `tomcat:8-jre7` | No documentation, but just open http://localhost:8080/  |
+| MapGuide | `jumpinjackie/mapguide-base` | Jackie Ng | https://github.com/jumpinjackie/mapguide-centos-docker | as a base image? | - | `centos:centos6` | Dockerfile is missing command, run with `docker run --rm -it -p 8008:8008 jumpinjackie/mapguide-base /usr/bin/supervisord`, but only shows [error](https://github.com/jumpinjackie/mapguide-centos-docker/issues/4 |
+| pycsw | `geocontainer/pycsw` | [Geocontainers](http://geocontainers.org/) | https://github.com/geocontainers/dockerfiles | - | - | `alpine:3.4` | very short documenation only, simply open CSW Capabilities at http://<ip>/ |
+| pycsw | `birdhouse/pycsw` | [Birdhouse](http://bird-house.github.io/) | https://github.com/bird-house/birdhouse-playground | - | - | `birdhouse/bird-base:latest` | no docs; only pycsw 1.10.3, but Capabilities available at http://<ip>:8082/csw?service=CSW&request=GetCapabilities |
+| pycsw | `datagov/catalog-pycsw` | [U.S. General Services Administration](https://github.com/GSA) | datagov/catalog-pycsw | [production use for catalog.data.gov](https://github.com/GSA/catalog-app) | - | `ubuntu:14.04` | tailored to their installation, docs lacking; run with `` and should be available at http://<ip>/csw - does not work! |
+| pycsw | `axiom/docker-pycsw` | [Axiom Data Science](http://axiomdatascience.com/) | https://github.com/axiom-data-science/docker-pycsw | testing as well as production | - | `phusion/baseimage:0.9.18` (Ubuntu++) | good documentation, [currently not working though](https://github.com/axiom-data-science/docker-pycsw/issues/1) |
+| Zoo-Project | `yoms/zoo-project` | yomd | https://github.com/yoms/zoo-project | - | file `LICENSE` | `centos:6.7` | no documentation, seems to start but don't know where to look next |
+| Team Engine | `tfr42/teamengine` | tfr42 | https://hub.docker.com/r/tfr42/teamengine/ | - | - | `-` | Dockerfile missing, but good instructions |
 | 52°North WPS | `ciwater/n52wps` | Tethys Platform, 3rd party | https://github.com/CI-WATER/tethys_docker
  | 52 North Web Processing Service with GRASS and Sextante backends enabled. | - | ` ubuntu:14.04` | good instructions, several processing backends included  |
 | 52°North WPS | `zuncle/52n-wps` | Xavier Thomas, 3rd party | https://bitbucket.org/zuncle/docker | - | - | `zuncle/tomcat8-oracle-java8` | installs from source using Maven |
@@ -90,6 +88,7 @@
 - QGIS: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=qgis&starCount=1>
 - PostGIS: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=postgis&starCount=0>
 - tileserver-mapnik/mapnik: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=mapnik&starCount=0>
+- osm2pgwsl: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=osm2pgsql&starCount=0>
 
 ## Seen but sorted out
 
@@ -110,6 +109,9 @@
 - https://hub.docker.com/r/turnkeylinux/sahana-eden-14.1/ (and other repos under the same username) - see https://www.turnkeylinux.org/blog/14.0-optimized-builds-pt2-proxmox-opennode-docker#docker (no Dockerfile)
 - https://hub.docker.com/r/segoerke (Sebastian Goerke) has geonetwork, geoserver, but no Dockerfiles
 - https://hub.docker.com/r/jusabatier/georchestra_geonetwork/ (warfiles are mounted at build time - not transferable, not documented)
+- https://hub.docker.com/r/ioos/catalog-docker-pycsw/ by [IOOS](https://ioos.us/) (no docs; tailored to IOOS deployment, also CKAN as base image...)
+- https://github.com/GeographicaGS/Docker-PyCSW (not on Docker Hub)
+
 
 ## TODO (help welcome!)
 
