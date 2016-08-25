@@ -39,11 +39,9 @@
 | pdal | `` | PDAL maintainers | www.pdal.io/workshop/docker.html | PDAL stands on the shoulders of giants. It uses GDAL, GEOS, and many other dependencies. Because of this, it is very challenging to build it yourself. We could easily burn an entire workshop learning the esoteric build miseries of PDAL and all of its dependencies. Fortunately, Docker will allow us to use a fully-featured known configuration to run our examples and exercises without having to suffer so much. | License | `pdal/dependencies`, [which is based on](https://github.com/PDAL/PDAL/blob/master/scripts/docker/dependencies/Dockerfile) `ubuntu:15.04` | great docs; build libs from source;  |
 | saga | `ntonshevtsov/saga-gis` |  | - | - | - | `-` | no Dockerfile, but works! Use `xhost +` before and `xhost -` after |
 | grass | `geodata/grass` | [GeoData Institute](https://github.com/geo-data), 3rd party | https://github.com/geo-data/grass-docker | specific subservsion version of grass compiled against specific gdal version | - | `ubuntu:trusty` | good instructions for usage and build, GRASS is build outside of container, see Makefile in repo |
-
-| opticks | Hub | Maintainer | Link | goals | License | Base | Comments |
-
-| cartodb | Hub | Maintainer | Link | goals | License | Base | Comments |
-
+| opticks | `toddstavish/opticks` | Todd Stavish | https://github.com/toddstavish/Dockerfiles | - | - | `ubuntu:15.04` | run with `docker run -i -t -v /tmp/.X11-unix:/tmp/.X11-unix -e DISPLAY=unix$DISPLAY -v $(pwd)/tmp:/home/data toddstavish/opticks` |
+| opticks | `tclarke/opticks` | Trevor R.H. Clarke/Opticks | https://github.com/tclarke/opticks-docker | - | - | `centos:centos7` | good documentation, error on run; |
+| CartoDB | `sverhoeven/cartodb` | Stefan Verhoeven, 3rd party | https://github.com/sverhoeven/docker-cartodb | fully working cartodb development solution without the installation hassle. | `ubuntu:14.04` | large image; includes multiple "apps" (postgres, node, redis-server); use together with nginx proxy in container: <https://hub.docker.com/r/spawnthink/cartodb-nginx/> |
 | nominatim | `helvalius/nominatim-docker-development` | helvalius, 3rd party | https://github.com/helvalius/nominatim-docker | builds current master > development | - | `ubuntu:14.04` | includes PG database and apache2 |
 | nominatim | `mediagis/nominatim` | [winsento](https://github.com/winsento)/mediagis, 3rd party | https://github.com/mediagis/nominatim-docker | "100% working container" | - | `ubuntu:trusty` | fork by [cartography](https://github.com/cartography/nominatim-docker), test data is in Monaco |
 | osmtools | `mediagis/osmtools` | [winsento](https://github.com/winsento)/mediagis, 3rd party | https://github.com/mediagis/osmtools | package CLI tools osmconvert, osmfilter, osmupdate | - | `ubuntu:latest` | fork by [cartography](https://hub.docker.com/r/cartography/osmtools/) |
@@ -89,6 +87,7 @@
 - PostGIS: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=postgis&starCount=0>
 - tileserver-mapnik/mapnik: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=mapnik&starCount=0>
 - osm2pgwsl: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=osm2pgsql&starCount=0>
+- CartodB, see <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=cartodb&starCount=0>
 
 ## Seen but sorted out
 
