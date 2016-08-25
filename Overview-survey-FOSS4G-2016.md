@@ -23,8 +23,8 @@
 | MapServer | `geodata/mapserver` | [GeoData Institute](https://github.com/geo-data), 3rd party  | https://github.com/geo-data/mapserver-docker | mapserver with a "broad range of options enabled including a comprehensive GDAL library" | - | `geodata/gdal:latest` | good instructions |
 | geogig | `kartoza/geogig` | kartoza/Tim Sutton, 3rd party | https://github.com/kartoza/docker-geogig | ? | - | `ubuntu:14.04` | untested |
 | geogig server and cli | `jasoncallaway/geogig-server` and `jasoncallaway/geogig-cli` | Jason Callaway, 3rd party | https://github.com/jason-callaway | ? | - | `centos:latest` | under development, untested |
-| tileserver-mapnik | Hub | Maintainer | Link | goals | License | Base | Comments |
-| osm2vectortiles | Hub | Maintainer | Link | goals | License | Base | Comments |
+| tileserver-mapnik | `klokantech/tileserver-mapnik` | [klokantech](https://hub.docker.com/u/klokantech/) | https://github.com/klokantech/tileserver-mapnik | Mapnik based map tileserver generating raster tiles from MapBox Studio project & custom vector tiles | file `License` | `node:0.10` | installation instructions just refer to the Dockerfile - nice! see instructions <http://osm2vectortiles.org/docs/serve-raster-tiles-docker/> |
+| osm2vectortiles | Hub | Maintainer | Link | goals | License | Base | see also tileserver-mapnik by klokantech |
 | mapsherpa | Hub | Maintainer | Link | goals | License | Base | Comments |
 | mapcache | Hub | Maintainer | Link | goals | License | Base | Comments |
 | geoblacklight | Hub | Maintainer | Link | goals | License | Base | Comments |
@@ -38,20 +38,16 @@
 | opticks | Hub | Maintainer | Link | goals | License | Base | Comments |
 | cartodb | Hub | Maintainer | Link | goals | License | Base | Comments |
 | nominatim | `helvalius/nominatim-docker-development` | helvalius, 3rd party | https://github.com/helvalius/nominatim-docker | builds current master > development | - | `ubuntu:14.04` | includes PG database and apache2 |
-| nominatim | `mediagis/nominatim` | [winsento](https://github.com/winsento)/mediagis, 3rd party | https://github.com/mediagis/nominatim-docker | "100% working container" | - | `ubuntu:trusty` | fork by [cartography](https://github.com/cartography/nominatim-docker), test data is Monaco |
+| nominatim | `mediagis/nominatim` | [winsento](https://github.com/winsento)/mediagis, 3rd party | https://github.com/mediagis/nominatim-docker | "100% working container" | - | `ubuntu:trusty` | fork by [cartography](https://github.com/cartography/nominatim-docker), test data is in Monaco |
 | osmtools | `mediagis/osmtools` | [winsento](https://github.com/winsento)/mediagis, 3rd party | https://github.com/mediagis/osmtools | package CLI tools osmconvert, osmfilter, osmupdate | - | `ubuntu:latest` | fork by [cartography](https://hub.docker.com/r/cartography/osmtools/) |
 | orsm | Hub | Maintainer | Link | goals | License | Base | Comments |
 | osrm (Frontend, Backend) | `cartography/osrm-backend-docker` and `docker pull cartography/osrm-frontend-docker` | Project-OSRM | http://project-osrm.org/ | - | LICENSE.txt | `ubuntu:trusty` | untested, documentation seems good |
 | osmosis | Hub | Maintainer | Link | goals | License | Base | Comments |
 | osm2pgsql | Hub | Maintainer | Link | goals | License | Base | Comments |
-| r-spatial | Hub | Maintainer | Link | goals | License | Base | Comments |
-| neo4j-spatial | Hub | Maintainer | Link | goals | License | Base | Comments |
-| ckan-spatial | Hub | Maintainer | Link | goals | License | Base | Comments |
-| ubuntugis-docker | Hub | Maintainer | Link | goals | License | Base | Comments |
-| elasticsearch | Hub | Maintainer | Link | goals | License | Base | Comments |
-| mongodb | Hub | Maintainer | Link | goals | License | Base | Comments |
-| mapnik | Hub | Maintainer | Link | goals | License | Base | Comments |
-| sahana | Hub | Maintainer | Link | goals | License | Base | Comments |
+| r-spatial | `achubaty/r-spatial-base` and `achubaty/r-spatial-devel` | Alex Chubaty | https://github.com/achubaty/rocker-files | extend Rocker base image with spatial packages | License | `rocker/r-base:latest` respectively `rocker/r-devel:latest` |  |
+| neo4j-spatial | `jeffreyjharris/docker-neo4j-spatial` | Kenny Bastani, 3rd party | https://github.com/jeffreyjharris/docker-neo4j-spatial | goals | - | `java:openjdk-8-jdk` | open at <http://localhost:7474/browser/>; extension/fork of `kbastani/docker-neo4j` |
+| ubuntugis-docker | `javimarlop/ubuntugis-docker`  | Martinez-Lopez Javier, 3rd party | https://github.com/javimarlop/ubuntugis-docker | VM using Docker for Geospatial Analysis | - | `ubuntu:14.04` | untested; really installs a lot of stuff, not best use of Docker |
+| mapnik | `mapsquare/mapnik3` | [mapsquare](https://hub.docker.com/u/mapsquare/) | https://github.com/jawg/docker-mapnik3 | - | - | `debian:jessie` | versions as tags; untested, partial instructions only |
 | GeoNode | Hub | Maintainer | Link | goals | License | Base | Comments |
 | geosuite | Hub | Maintainer | Link | goals | License | Base | Comments |
 | landsat-base | Hub | Maintainer | Link | goals | License | Base | Comments |
@@ -64,23 +60,26 @@
 | opendronemap | Hub | Maintainer | Link | goals | License | Base | Comments |
 | geodocker-cluster | Hub | Maintainer | Link | goals | License | Base | Comments |
 | geomajas | Hub | Maintainer | Link | goals | License | Base | Comments |
-
 | GeoMOOSE | Hub | Maintainer | Link | goals | License | Base | Comments |
 | Mapbender | Hub | Maintainer | Link | goals | License | Base | Comments |
 | MapBuilder | Hub | Maintainer | Link | goals | License | Base | Comments |
 | MapFish | Hub | Maintainer | Link | goals | License | Base | Comments |
 | gvSIG | Hub | Maintainer | Link | goals | License | Base | Comments |
-| Marble | Hub | Maintainer | Link | goals | License | Base | Comments |
 | FDO | Hub | Maintainer | Link | goals | License | Base | Comments |
 | GEOS | Hub | Maintainer | Link | goals | License | Base | Comments |
-| GeoTools | Hub | Maintainer | Link | goals | License | Base | Comments |
 | OSSIM | Hub | Maintainer | Link | goals | License | Base | Comments |
 | pycsw | Hub | Maintainer | Link | goals | License | Base | Comments |
 | istSOS | Hub | Maintainer | Link | goals | License | Base | Comments |
-| PyWPS | Hub | Maintainer | Link | goals | License | Base | Comments |
+| PyWPS | `NA` | - | - | - | - | - |  |
 | Zoo-Project | Hub | Maintainer | Link | goals | License | Base | Comments |
 | Team Engine | Hub | Maintainer | Link | goals | License | Base | Comments |
 | MetaCRS | Hub | Maintainer | Link | goals | License | Base | Comments |
+| 52°North WPS | `ciwater/n52wps` | Tethys Platform, 3rd party | https://github.com/CI-WATER/tethys_docker
+ | 52 North Web Processing Service with GRASS and Sextante backends enabled. | - | ` ubuntu:14.04` | good instructions, several processing backends included  |
+| 52°North WPS | `zuncle/52n-wps` | Xavier Thomas, 3rd party | https://bitbucket.org/zuncle/docker | - | - | `zuncle/tomcat8-oracle-java8` | installs from source using Maven |
+| 52°North WPS | `geocontainers/52n-wps` | [Geocontainers](http://geocontainers.org/) | https://github.com/geocontainers/dockerfiles/tree/master/52n-wps | ? | - | `tomcat:9` | - |
+| 52°North SOS | Hub | Maintainer | Link | goals | License | Base | only makes sense when using compose file, which includes PostGIS, work in progess at <https://github.com/geocontainers/dockerfiles/issues/4> |
+| epsg.io | `klokantech/epsg.io` | [klokantech](https://hub.docker.com/u/klokantech/) | https://github.com/klokantech/epsg.io | - | file `LICENSE` | `klokantech/gdal:1.11` | Run with `-p 8080:8080` to open at <http://localhost:8080/> Run a clone in you local network |
 
 ## Projects with (many) more images, only the most downloaded/starred were checked
 
@@ -88,7 +87,7 @@
 - nominatim: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=1&q=nominatim&starCount=0>
 - QGIS: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=qgis&starCount=1>
 - PostGIS: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=postgis&starCount=0>
-- tileserver-mapnik: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=mapnik&starCount=0>
+- tileserver-mapnik/mapnik: <https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=mapnik&starCount=0>
 
 ## Seen but sorted out
 
@@ -101,15 +100,23 @@
 - https://hub.docker.com/r/radiantbluetechnologies/rialto-cesium/ (could be interesting fork, but no usage instructions)
 - https://hub.docker.com/r/pamtrak06/grass7-ubuntu14.04/ (unclear why apache is needed, instructions end with docker exec - not well designed)
 - https://github.com/dit4c/dockerfile-dit4c-container-qgis (by [DIT4C](http://dit4c.github.io/), 3rd party, based on `dit4c/dit4c-container-x11:debian`, no README/usage instructions)
+- https://hub.docker.com/r/kaiserpelagic/mapnik2.3/ (no Dockerfile, no instructions)
+- https://hub.docker.com/r/tnris/docker-node-mapnik/ (no Dockerfile, no instructions)
+- https://hub.docker.com/r/instagis/mapnik/ (no Dockerfile, partial instructions)
+- https://hub.docker.com/r/massimo1962/ckan-spatial/ (no Dockerfile, coarse instructions)
+- https://hub.docker.com/r/agrian/ubuntugis/~/dockerfile/ (coarse instructions, actually not using ubuntugis)
+- https://hub.docker.com/r/turnkeylinux/sahana-eden-14.1/ (and other repos under the same username) - see https://www.turnkeylinux.org/blog/14.0-optimized-builds-pt2-proxmox-opennode-docker#docker (no Dockerfile)
 
 ## TODO (help welcome!)
 
+- PyWPS, see start at 
 - https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=python+geo&starCount=0
 - https://www.locationtech.org/list-of-projects
 
-## High level projects with some geo/GIS relation
+## Images with some geo/GIS relation
 
 - R: [Rocker](https://hub.docker.com/r/rocker)
+- Geospatial Jupyter: <https://hub.docker.com/r/weihanglo/geo-jupyter/>
 
 ## Sources
 
