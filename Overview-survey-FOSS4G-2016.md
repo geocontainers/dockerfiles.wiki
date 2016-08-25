@@ -9,17 +9,17 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | degree | `...` | Degree TMC | https://github.com/tfr42/deegree-docker | - | NA | `tomcat:8-jre7` and `java:8` (which is `debian:jessie`) | aslo docker-compose with PostGIS, [extensive docs from FOSS4G '16](https://docs.google.com/document/d/1DEcTxNKMtJD3LjONKz4O9umowTh3KnMfDB4cuDYBGfI/edit#heading=h.c7bibbfs1pv) |
 | PostGIS | Hub | Maintainer | Link | goals | License | Base | Comments |
-| qgis | Hub | Maintainer | Link | goals | License | Base | Comments |
+| QGIS | Hub | Maintainer | Link | goals | License | Base | Comments |
 | postgres/postGIS | Hub | Maintainer | Link | goals | License | Base | Comments |
-| geoserver | `winsent/geoserver` | [winsento](https://github.com/winsento)/"ololoteam", independent | https://bitbucket.org/ololoteam/geoserver-docker | unclear - production? | - | | uses Oracle Java |
-| mapserver | `geodata/mapserver` | [GeoData Institute](https://github.com/geo-data), 3rd party  | https://github.com/geo-data/mapserver-docker | mapserver with a "broad range of options enabled including a comprehensive GDAL library" | - | `geodata/gdal:latest` | good instructions |
+| GeoServer | `winsent/geoserver` | [winsento](https://github.com/winsento)/"ololoteam", independent | https://bitbucket.org/ololoteam/geoserver-docker | unclear - production? | - | | uses Oracle Java |
+| MapServer | `geodata/mapserver` | [GeoData Institute](https://github.com/geo-data), 3rd party  | https://github.com/geo-data/mapserver-docker | mapserver with a "broad range of options enabled including a comprehensive GDAL library" | - | `geodata/gdal:latest` | good instructions |
 | geogig | Hub | Maintainer | Link | goals | License | Base | Comments |
 | tileserver-mapnik | Hub | Maintainer | Link | goals | License | Base | Comments |
 | osm2vectortiles | Hub | Maintainer | Link | goals | License | Base | Comments |
 | mapsherpa | Hub | Maintainer | Link | goals | License | Base | Comments |
 | mapcache | Hub | Maintainer | Link | goals | License | Base | Comments |
 | geoblacklight | Hub | Maintainer | Link | goals | License | Base | Comments |
-| orfeo | Hub | Maintainer | Link | goals | License | Base | Comments |
+| Orfeo ToolBox (OTB) | Hub | Maintainer | Link | goals | License | Base | Comments |
 | imagemagick | Hub | Maintainer | Link | goals | License | Base | Comments |
 | gdal | `geodata/gdal` | [GeoData Institute](https://github.com/geo-data), 3rd party | https://github.com/geo-data/gdal-docker | build specific versions of gdal from source, see [tags](https://hub.docker.com/r/geodata/gdal/tags/) | - | `ubuntu:trusty` | some forks, e.g. [geometalab](https://hub.docker.com/r/geometalab/gdal-debian/), compare on GitHub before use |
 | gdal | `spara/gdal_ef` | independent | https://github.com/spara/gdal-docker | demo FOSS4G-NA 2016 | - | `ubuntu:trusty` | - |
@@ -43,11 +43,11 @@
 | mongodb | Hub | Maintainer | Link | goals | License | Base | Comments |
 | mapnik | Hub | Maintainer | Link | goals | License | Base | Comments |
 | sahana | Hub | Maintainer | Link | goals | License | Base | Comments |
-| geonode | Hub | Maintainer | Link | goals | License | Base | Comments |
+| GeoNode | Hub | Maintainer | Link | goals | License | Base | Comments |
 | geosuite | Hub | Maintainer | Link | goals | License | Base | Comments |
 | landsat-base | Hub | Maintainer | Link | goals | License | Base | Comments |
 | cesium terrain server and cesium.js | `geodata/cesium-terrain-server` | [GeoData Institute](https://github.com/geo-data), 3rd party  | https://github.com/geo-data/cesium-terrain-server | goals | - | Base | good documentation, untested because tiles must be created first |
-| geonetwork | Hub | Maintainer | Link | goals | License | Base | Comments |
+| GeoNetwork | Hub | Maintainer | Link | goals | License | Base | Comments |
 | shapely | Hub | Maintainer | Link | goals | License | Base | Comments |
 | fiona | Hub | Maintainer | Link | goals | License | Base | Comments |
 | landsat | Hub | Maintainer | Link | goals | License | Base | Comments |
@@ -56,10 +56,22 @@
 | geodocker-cluster | Hub | Maintainer | Link | goals | License | Base | Comments |
 | geomajas | Hub | Maintainer | Link | goals | License | Base | Comments |
 
-| pdal | Hub | Maintainer | Link | goals | License | Base | Comments |
-| pdal | Hub | Maintainer | Link | goals | License | Base | Comments |
-| pdal | Hub | Maintainer | Link | goals | License | Base | Comments |
-| pdal | Hub | Maintainer | Link | goals | License | Base | Comments |
+| GeoMOOSE | Hub | Maintainer | Link | goals | License | Base | Comments |
+| Mapbender | Hub | Maintainer | Link | goals | License | Base | Comments |
+| MapBuilder | Hub | Maintainer | Link | goals | License | Base | Comments |
+| MapFish | Hub | Maintainer | Link | goals | License | Base | Comments |
+| gvSIG | Hub | Maintainer | Link | goals | License | Base | Comments |
+| Marble | Hub | Maintainer | Link | goals | License | Base | Comments |
+| FDO | Hub | Maintainer | Link | goals | License | Base | Comments |
+| GEOS | Hub | Maintainer | Link | goals | License | Base | Comments |
+| GeoTools | Hub | Maintainer | Link | goals | License | Base | Comments |
+| OSSIM | Hub | Maintainer | Link | goals | License | Base | Comments |
+| pycsw | Hub | Maintainer | Link | goals | License | Base | Comments |
+| istSOS | Hub | Maintainer | Link | goals | License | Base | Comments |
+| PyWPS | Hub | Maintainer | Link | goals | License | Base | Comments |
+| Zoo-Project | Hub | Maintainer | Link | goals | License | Base | Comments |
+| Team Engine | Hub | Maintainer | Link | goals | License | Base | Comments |
+| MetaCRS | Hub | Maintainer | Link | goals | License | Base | Comments |
 
 ## Projects with (many) more images, only the most downloaded checked
 
@@ -79,6 +91,7 @@
 ## TODO (help welcome!)
 
 - https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=python+geo&starCount=0
+- https://www.locationtech.org/list-of-projects
 
 ## High level projects with some geo/GIS relation
 
