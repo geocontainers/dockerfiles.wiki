@@ -24,15 +24,6 @@
 | geogig | `kartoza/geogig` | kartoza/Tim Sutton, 3rd party | https://github.com/kartoza/docker-geogig | ? | - | `ubuntu:14.04` | untested |
 | geogig server and cli | `jasoncallaway/geogig-server` and `jasoncallaway/geogig-cli` | Jason Callaway, 3rd party | https://github.com/jason-callaway | ? | - | `centos:latest` | under development, untested |
 | tileserver-mapnik | `klokantech/tileserver-mapnik` | [klokantech](https://hub.docker.com/u/klokantech/) | https://github.com/klokantech/tileserver-mapnik | Mapnik based map tileserver generating raster tiles from MapBox Studio project & custom vector tiles | file `License` | `node:0.10` | installation instructions just refer to the Dockerfile - nice! see instructions <http://osm2vectortiles.org/docs/serve-raster-tiles-docker/> |
-
-| osm2vectortiles | Hub | Maintainer | Link | goals | License | Base | see also tileserver-mapnik by klokantech |
-
-| mapsherpa | Hub | Maintainer | Link | goals | License | Base | Comments |
-
-| mapcache | Hub | Maintainer | Link | goals | License | Base | Comments |
-
-| geoblacklight | Hub | Maintainer | Link | goals | License | Base | Comments |
-
 | gdal | `geodata/gdal` | [GeoData Institute](https://github.com/geo-data), 3rd party | https://github.com/geo-data/gdal-docker | build specific versions of gdal from source, see [tags](https://hub.docker.com/r/geodata/gdal/tags/) | - | `ubuntu:trusty` | some forks, e.g. [geometalab](https://hub.docker.com/r/geometalab/gdal-debian/), compare on GitHub before use |
 | gdal | `spara/gdal_ef` | 3rd party | https://github.com/spara/gdal-docker | demo FOSS4G-NA 2016 | - | `ubuntu:trusty` | - |
 | Cartaro | `geops/cartaro` | [Cartaro]() | https://www.drupal.org/node/2579221 | - | - | `` | good docs, works |
@@ -78,6 +69,18 @@
 | 52°North WPS | `geocontainers/52n-wps` | [Geocontainers](http://geocontainers.org/) | https://github.com/geocontainers/dockerfiles/tree/master/52n-wps | ? | - | `tomcat:9` | - |
 | 52°North SOS | Hub | Maintainer | Link | goals | License | Base | only makes sense when using compose file, which includes PostGIS, work in progess at <https://github.com/geocontainers/dockerfiles/issues/4> |
 | epsg.io | `klokantech/epsg.io` | [klokantech](https://hub.docker.com/u/klokantech/) | https://github.com/klokantech/epsg.io | - | file `LICENSE` | `klokantech/gdal:1.11` | Run with `-p 8080:8080` to open at <http://localhost:8080/> Run a clone in you local network |
+
+| osm2vectortiles | Hub | Maintainer | Link | goals | License | Base | see also tileserver-mapnik by klokantech |
+https://hub.docker.com/r/osm2vectortiles
+
+| mapsherpa | Hub | Maintainer | Link | goals | License | Base | Comments |
+https://hub.docker.com/u/mapsherpa/
+
+| mapcache | Hub | Maintainer | Link | goals | License | Base | Comments |
+https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=mapcache&starCount=0
+
+| geoblacklight | Hub | Maintainer | Link | goals | License | Base | Comments |
+https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=geoblacklight&starCount=0
 
 ## Projects with (many) more images, only the most downloaded/starred were checked
 
